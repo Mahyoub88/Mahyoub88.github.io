@@ -12,6 +12,7 @@ export function Footer() {
   const links = [
     linkedin && { label: 'LinkedIn', url: linkedin },
     github && { label: 'GitHub', url: github },
+    { label: 'Stack Overflow', url: 'https://stackoverflow.com/users/33375837/mohammed-mahyoub' },
     orcidUrl && { label: 'ORCID', url: orcidUrl },
     resumeUrl && { label: 'Download CV', url: resumeUrl },
   ].filter((l): l is { label: string; url: string } => Boolean(l))
